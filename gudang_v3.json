@@ -1,0 +1,23 @@
+[
+    {
+        "tipe": "elektronik",
+        "id": "E01",
+        "nama": "Laptop Pro",
+        "harga": 12000000,
+        "garansi": 12
+    },
+    {
+        "tipe": "konsumsi",
+        "id": "K02",
+        "nama": "Roti Coklat",
+        "harga": 15000,
+        "tgl_exp": "2024-05-10"
+    },
+    {
+        "tipe": "konsumsi",
+        "id": "K03",
+        "nama": "Susu Segar",
+        "harga": 20000,
+        "tgl_exp": "2026-12-31"
+    }
+]
